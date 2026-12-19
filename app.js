@@ -138,7 +138,7 @@
       review_desc: 'شارك تجربتك مع مكتب FIACCOF عبر صفحتنا الرسمية على خرائط Google.',
       review_cta: 'اترك تقييماً عبر خرائط Google',
 
-      footer_line: 'FIACCOF · فاس — الأستاذ القريشي ميلود · CartePro Maroc',
+      footer_line: 'FIACCOF · فاس — الأستاذ القريشي ميلود',
 
       toast_shared: 'تم نسخ رابط البطاقة الرقمية بنجاح.',
       toast_vcard: 'جاري تحميل بطاقة الاتصال FIACCOF.vcf...',
@@ -295,7 +295,7 @@
       review_desc: 'Partagez votre expérience avec le cabinet FIACCOF sur notre fiche officielle Google Maps.',
       review_cta: 'Laisser un avis sur Google Maps',
 
-      footer_line: 'FIACCOF · Fès — Maître El Koraichi Miloud · CartePro Maroc',
+      footer_line: 'FIACCOF · Fès — Maître El Koraichi Miloud',
 
       toast_shared: 'Lien de la carte numérique copié.',
       toast_vcard: 'Téléchargement de la fiche contact FIACCOF.vcf...',
@@ -452,7 +452,7 @@
       review_desc: 'Share your experience with FIACCOF on our official Google Maps listing.',
       review_cta: 'Leave a Google Maps Review',
 
-      footer_line: 'FIACCOF · Fes — Maître El Koraichi Miloud · CartePro Maroc',
+      footer_line: 'FIACCOF · Fes — Maître El Koraichi Miloud',
 
       toast_shared: 'Digital card link copied.',
       toast_vcard: 'Downloading contact card FIACCOF.vcf...',

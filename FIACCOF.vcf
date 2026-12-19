@@ -9,4 +9,7 @@ TEL;TYPE=WORK,VOICE:+212535733311
 EMAIL;TYPE=WORK:fiaccof@gmail.com
 URL:https://cartepro414-alt.github.io/fiaccof-fes/
 ADR;TYPE=WORK:;;Appt 6\, Résidence ANASS\, 60 Rue IFNI\, Hay NAJAH;Fès;;;Maroc
+GEO:34.0232806;-4.9882647
+item1.URL;TYPE=WORK:https://maps.app.goo.gl/uEBXHfBbhiXw5vwK6
+item1.X-ABLabel:Google Maps
 END:VCARD

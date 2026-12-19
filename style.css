@@ -1718,6 +1718,35 @@ html[data-theme="dark"] .google-prism-stage__shadow {
   .binder-card__arrow { width: 24px; height: 24px; font-size: 0.76rem; }
 }
 
+/* Mobile topbar: keep the signature and touch controls centered without overflow. */
+@media (max-width: 520px) {
+  .topbar {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+  }
+  .topbar .brand-signature {
+    width: 216px;
+    max-width: 100%;
+    height: 50px;
+  }
+  .topbar .brand-signature__label { gap: 5px; padding: 0 22px; }
+  .topbar .brand-signature__name { font-size: 0.84rem; letter-spacing: 0.09em; }
+  .topbar .brand-signature__city { font-size: 0.75rem; }
+  html[lang="fr"] .topbar .brand-signature__city,
+  html[lang="en"] .topbar .brand-signature__city { font-size: 0.73rem; letter-spacing: 0.07em; }
+  .topbar__controls {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 100%;
+  }
+  .topbar .lang-btn { min-width: 40px; min-height: 44px; padding: 0 7px; font-size: 0.75rem; }
+  .topbar .icon-orb { width: 44px; height: 44px; flex: 0 0 44px; }
+}
+
 /* ==========================================================================
    15. ACCESSIBILITY & ADAPTIVE SIGNATURE (Budget / Low-Power Phones)
    ========================================================================== */

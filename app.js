@@ -21,7 +21,7 @@
     // Publication gate: set false if OPCA logo usage authorization is not yet confirmed
     SHOW_OPCA_BADGE: true,
     STORAGE_LANG: 'fiaccof_v5_lang',
-    STORAGE_THEME: 'fiaccof_v5_theme'
+    STORAGE_THEME: 'fiaccof_v12_theme'
   };
 
   /* ------------------------------------------------------------------------
@@ -29,16 +29,25 @@
      ------------------------------------------------------------------------ */
   const I18N = {
     ar: {
-      page_title: 'FIACCOF · فاس — الأستاذ القريشي ميلود | محاسب معتمد من طرف الدولة',
+      page_title: 'FIACCOF · فاس — السيد القريشي ميلود | محاسب معتمد من طرف الدولة',
       brand_chip: 'FIACCOF · فاس',
       city: 'فاس',
-      owner_name: 'الأستاذ القريشي ميلود',
+      owner_name: 'السيد القريشي ميلود',
       owner_title: 'محاسب معتمد من طرف الدولة',
       opca_kicker: 'الاعتماد المهني',
       opca_caption: 'المنظمة المهنية للمحاسبين المعتمدين',
       opca_law: 'ممارسة منظمة وفق القانون رقم 127-12 المعدل بالقانون 53-19',
       descriptor: 'مكتب المحاسبة والاستشارة الجبائية وتأسيس الشركات',
-      portrait_alt: 'صورة مؤسسية مؤقتة — الأستاذ القريشي ميلود',
+      portrait_alt: 'صورة السيد القريشي ميلود — عرض الصورة كاملة',
+      opca_verify: 'رقم القيد 441 · تحقق من السجل الرسمي',
+      act_review: 'تقييم على Google',
+      reminder_title: 'ذكّرني بالاتصال بالمكتب',
+      reminder_label: 'اليوم والساعة (بتوقيت جهازك)',
+      reminder_save: 'إضافة تذكير إلى التقويم',
+      reminder_note: 'تذكير شخصي فقط؛ ليس حجزاً للموعد. افتح الملف وأكّد حفظه في التقويم.',
+      reminder_invalid: 'اختر وقتاً مستقبلياً.',
+      reminder_ready: 'تم إعداد التذكير. افتح الملف وأكّد إضافته للتقويم.',
+      reminder_event: 'الاتصال بمكتب FIACCOF',
 
       act_call: 'اتصال',
       act_whatsapp: 'واتساب',
@@ -138,7 +147,7 @@
       review_desc: 'شارك تجربتك مع مكتب FIACCOF عبر صفحتنا الرسمية على خرائط Google.',
       review_cta: 'اترك تقييماً عبر خرائط Google',
 
-      footer_line: 'FIACCOF · فاس — الأستاذ القريشي ميلود',
+      footer_line: 'FIACCOF · فاس — السيد القريشي ميلود',
 
       toast_shared: 'تم نسخ رابط البطاقة الرقمية بنجاح.',
       toast_vcard: 'جاري تحميل بطاقة الاتصال FIACCOF.vcf...',
@@ -170,7 +179,7 @@
       share_fallback_select: 'تحديد الرابط',
       toast_share_selected: 'تم تحديد الرابط — اضغط نسخ للمشاركة.',
 
-      wa_greeting: 'السلام عليكم الأستاذ القريشي ميلود،',
+      wa_greeting: 'السلام عليكم السيد القريشي ميلود،',
       wa_needs: {
         consultation: 'أرغب في الحصول على استشارة مهنية لدى مكتب FIACCOF بفاس.',
         appointment: 'أرغب في طلب موعد لدى مكتب FIACCOF بفاس.',
@@ -186,16 +195,25 @@
     },
 
     fr: {
-      page_title: 'FIACCOF · Fès — Maître El Koraichi Miloud | Comptable agréé par l’État',
+      page_title: 'FIACCOF · Fès — MR EL KORAICHI MILOUD | Comptable agréé par l’État',
       brand_chip: 'FIACCOF · FÈS',
       city: 'Fès',
-      owner_name: 'Maître El Koraichi Miloud',
+      owner_name: 'MR EL KORAICHI MILOUD',
       owner_title: 'Comptable agréé par l’État',
       opca_kicker: 'Agrément professionnel',
       opca_caption: 'Organisation Professionnelle des Comptables Agréés',
       opca_law: 'Exercice réglementé conformément à la loi n° 127-12 modifiée par la loi 53-19',
       descriptor: 'Cabinet de comptabilité, conseil fiscal et constitution de sociétés',
-      portrait_alt: 'Portrait institutionnel temporaire — Maître El Koraichi Miloud',
+      portrait_alt: 'Portrait de MR EL KORAICHI MILOUD — afficher la photo entière',
+      opca_verify: 'N° d’inscription 441 · Vérifier au registre officiel',
+      act_review: 'Avis Google',
+      reminder_title: 'Me rappeler d’appeler le cabinet',
+      reminder_label: 'Jour et heure (heure de votre appareil)',
+      reminder_save: 'Ajouter un rappel au calendrier',
+      reminder_note: 'Rappel personnel, pas une réservation. Ouvrez le fichier et confirmez son ajout au calendrier.',
+      reminder_invalid: 'Choisissez une date et une heure futures.',
+      reminder_ready: 'Rappel préparé. Ouvrez le fichier et confirmez son ajout au calendrier.',
+      reminder_event: 'Appeler le cabinet FIACCOF',
 
       act_call: 'Appeler',
       act_whatsapp: 'WhatsApp',
@@ -295,7 +313,7 @@
       review_desc: 'Partagez votre expérience avec le cabinet FIACCOF sur notre fiche officielle Google Maps.',
       review_cta: 'Laisser un avis sur Google Maps',
 
-      footer_line: 'FIACCOF · Fès — Maître El Koraichi Miloud',
+      footer_line: 'FIACCOF · Fès — MR EL KORAICHI MILOUD',
 
       toast_shared: 'Lien de la carte numérique copié.',
       toast_vcard: 'Téléchargement de la fiche contact FIACCOF.vcf...',
@@ -327,7 +345,7 @@
       share_fallback_select: 'Sélectionner le lien',
       toast_share_selected: 'Lien sélectionné — copiez-le pour partager.',
 
-      wa_greeting: 'Bonjour Maître El Koraichi Miloud,',
+      wa_greeting: 'Bonjour MR EL KORAICHI MILOUD,',
       wa_needs: {
         consultation: 'Je souhaite solliciter un conseil professionnel auprès du cabinet FIACCOF à Fès.',
         appointment: 'Je souhaite convenir d’un rendez-vous au cabinet FIACCOF à Fès.',
@@ -343,16 +361,25 @@
     },
 
     en: {
-      page_title: 'FIACCOF · Fes — Maître El Koraichi Miloud | State-Certified Accountant',
+      page_title: 'FIACCOF · Fes — MR EL KORAICHI MILOUD | State-Certified Accountant',
       brand_chip: 'FIACCOF · FES',
       city: 'Fes',
-      owner_name: 'Maître El Koraichi Miloud',
+      owner_name: 'MR EL KORAICHI MILOUD',
       owner_title: 'State-Certified Accountant',
       opca_kicker: 'Professional Accreditation',
       opca_caption: 'Professional Organization of Certified Accountants (OPCA)',
       opca_law: 'Regulated practice under Moroccan Law No. 127-12 as amended by Law 53-19',
       descriptor: 'Accounting, Tax Advisory & Company Formation Firm',
-      portrait_alt: 'Temporary institutional portrait — Maître El Koraichi Miloud',
+      portrait_alt: 'Portrait of MR EL KORAICHI MILOUD — view full photograph',
+      opca_verify: 'Registration no. 441 · Verify official register',
+      act_review: 'Google Review',
+      reminder_title: 'Remind me to call the office',
+      reminder_label: 'Date and time (your device’s time)',
+      reminder_save: 'Add calendar reminder',
+      reminder_note: 'Personal reminder, not a booking. Open the file and confirm adding it to your calendar.',
+      reminder_invalid: 'Choose a future date and time.',
+      reminder_ready: 'Reminder prepared. Open the file and confirm adding it to your calendar.',
+      reminder_event: 'Call FIACCOF office',
 
       act_call: 'Call',
       act_whatsapp: 'WhatsApp',
@@ -452,7 +479,7 @@
       review_desc: 'Share your experience with FIACCOF on our official Google Maps listing.',
       review_cta: 'Leave a Google Maps Review',
 
-      footer_line: 'FIACCOF · Fes — Maître El Koraichi Miloud',
+      footer_line: 'FIACCOF · Fes — MR EL KORAICHI MILOUD',
 
       toast_shared: 'Digital card link copied.',
       toast_vcard: 'Downloading contact card FIACCOF.vcf...',
@@ -484,7 +511,7 @@
       share_fallback_select: 'Select link',
       toast_share_selected: 'Link selected — copy it to share.',
 
-      wa_greeting: 'Hello Maître El Koraichi Miloud,',
+      wa_greeting: 'Hello MR EL KORAICHI MILOUD,',
       wa_needs: {
         consultation: 'I would like to request a professional consultation with FIACCOF in Fes.',
         appointment: 'I would like to schedule an appointment at FIACCOF in Fes.',
@@ -912,6 +939,8 @@
     state.lang = lang;
     if (animate) triggerSweep();
     if (dom.toast) dom.toast.hidden = true;
+    const reminderStatus = $('#office-reminder-status');
+    if (reminderStatus) reminderStatus.hidden = true;
 
     dom.html.lang = lang;
     dom.html.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -1006,6 +1035,19 @@
      4. CONSULTATION & NON-INTRUSIVE QUICK SERVICE GUIDE
      ------------------------------------------------------------------------ */
   function updateSelectedTagUI() {
+    const prep = $('#consult-preparation');
+    const prepList = $('#consult-preparation-list');
+    const domainKey = state.selectedService?.domain || state.selectedDomain;
+    const tips = domainKey && SERVICES_DATA[domainKey]?.prep;
+    if (prep && prepList) {
+      prep.hidden = !tips;
+      prepList.textContent = '';
+      if (tips) (tips[state.lang] || tips.ar).forEach(tip => {
+        const item = document.createElement('li');
+        item.textContent = tip;
+        prepList.appendChild(item);
+      });
+    }
     if (!dom.serviceTag || !dom.serviceTagName) return;
     if (state.selectedService) {
       const svc = getServiceItem(state.selectedService.domain, state.selectedService.index);
@@ -1066,7 +1108,12 @@
       btn.type = 'button';
       btn.className = 'guide-rec-btn';
       const spanTxt = document.createElement('span');
-      spanTxt.textContent = svc[0];
+      const label = document.createElement('strong');
+      label.textContent = svc[0];
+      const desc = document.createElement('small');
+      desc.className = 'guide-rec-desc';
+      desc.textContent = svc[1] || '';
+      spanTxt.append(label, desc);
       const spanChev = document.createElement('span');
       spanChev.setAttribute('aria-hidden', 'true');
       spanChev.textContent = '›';
@@ -1782,6 +1829,44 @@
     });
   }
 
+  function initOfficeReminder() {
+    const form = $('#office-reminder-form');
+    const input = $('#office-reminder-time');
+    const status = $('#office-reminder-status');
+    if (!form || !input || !status) return;
+    const localInputValue = (date) => {
+      const pad = (n) => String(n).padStart(2, '0');
+      return date.getFullYear() + '-' + pad(date.getMonth()+1) + '-' + pad(date.getDate()) + 'T' + pad(date.getHours()) + ':' + pad(date.getMinutes());
+    };
+    const stamp = (date) => date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+    const normalizeMin = () => { input.min = localInputValue(new Date()); };
+    normalizeMin();
+    $('#office-reminder')?.addEventListener('toggle', normalizeMin);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const when = new Date(input.value);
+      if (!Number.isFinite(when.getTime()) || when <= new Date()) {
+        status.textContent = t('reminder_invalid'); status.hidden = false; return;
+      }
+      const eventTitle = t('reminder_event');
+      const now = new Date();
+      const content = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//CartePro Maroc//FIACCOF//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+        'UID:fiaccof-' + now.getTime() + '@cartepro414-alt.github.io',
+        'DTSTAMP:' + stamp(now),'DTSTART:' + stamp(when),
+        'DTEND:' + stamp(new Date(when.getTime()+15*60000)),
+        'SUMMARY:' + eventTitle, 'DESCRIPTION:FIACCOF - ' + CONFIG.PHONE_DISPLAY,
+        'URL:' + CONFIG.CANONICAL_URL,
+        'BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:FIACCOF','END:VALARM',
+        'END:VEVENT','END:VCALENDAR',''].join('\r\n');
+      const url = URL.createObjectURL(new Blob([content], { type:'text/calendar;charset=utf-8' }));
+      const link = document.createElement('a');
+      link.href = url; link.download = 'FIACCOF-rappel.ics';
+      document.body.append(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 15000);
+      status.textContent = t('reminder_ready'); status.hidden = false;
+    });
+  }
+
   function init() {
     const mem = navigator.deviceMemory || 4;
     const cores = navigator.hardwareConcurrency || 4;
@@ -1801,6 +1886,7 @@
     applyTheme(savedTheme, false);
     applyLanguage(savedLang, false);
     bindEvents();
+    initOfficeReminder();
     initNfcInteractions();
     initMotionObserver();
     initTouchBloom();

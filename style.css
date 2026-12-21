@@ -1772,3 +1772,23 @@ html.cp-lite .observe-motion * { animation: none !important; }
 
 html.cp-lite .is-save-permanent::before,
 html.cp-lite .is-save-permanent-dock::before { animation: none !important; opacity: 0.92 !important; }
+
+/* V12 — surgical identity and optional actions; all original Signature surfaces retained. */
+.portrait-showcase__real { z-index: 2; display: block; }
+.portrait-showcase__photo { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 43%; }
+.portrait-showcase__real:focus-visible { outline:3px solid #e7bd69; outline-offset:-4px; }
+.opca-verification { display:inline-flex; align-items:center; gap:5px; margin-top:7px; padding-block:3px; min-height:30px; font-size:.76rem; font-weight:700; color:var(--ink-primary); text-decoration:underline; text-underline-offset:3px; }
+html[data-theme="dark"] .opca-verification { color:#f6e7c1; }
+.contact-review-tile { margin:10px auto 0; width:min(66%, 340px); min-height:52px; padding:0 10px; flex-direction:row; gap:9px; border-width:9px; }
+.contact-review-tile .contact-tile__icon-wrap,.contact-review-tile .contact-tile__icon { width:30px; height:30px; flex-shrink:0; }
+.contact-review-tile .contact-tile__label { font-size:.84rem; }
+.consult-preparation { margin:0 0 12px; padding:8px 11px; border-radius:10px; border:1px solid rgba(235,198,118,.35); color:#f6e7c1; font-size:.78rem; }
+.consult-preparation summary, .office-reminder summary { cursor:pointer; font-weight:700; }
+.consult-preparation ul { padding-inline-start:21px; margin:8px 0 2px; color:#eef3fa; }
+.guide-rec-desc { display:block; margin-top:3px; font-size:.72rem; font-weight:500; line-height:1.35; color:#ebdfc4; }
+.office-reminder { border-top:1px solid rgba(206,165,84,.28); margin-top:9px; padding-top:9px; color:var(--ink-primary); font-size:.77rem; }
+.office-reminder form { display:grid; gap:6px; margin-top:8px; }
+.office-reminder input { font:inherit; color:var(--ink-primary); border:1px solid rgba(180,145,80,.65); border-radius:8px; background:transparent; min-width:0; width:100%; padding:8px; min-height:44px; direction:ltr; }
+.office-reminder__btn { border:1px solid rgba(206,165,84,.65); border-radius:9px; background:#152941; color:#fff4d3; min-height:44px; padding:8px; font:inherit; font-weight:700; }
+.office-reminder p { font-size:.71rem; color:var(--ink-muted); margin:0; }
+@media(max-width:420px) { .contact-review-tile { width:70%; margin-top:8px; min-height:49px; border-width:8px; } }

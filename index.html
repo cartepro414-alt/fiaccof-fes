@@ -553,8 +553,8 @@
                   <div class="nfc-face nfc-face--front">
                     <img
                       id="nfc-stage-recto-img"
-                      src="assets/nfc-recto-640.webp"
-                      srcset="assets/nfc-recto-640.webp 640w, assets/nfc-recto-hd.webp 1268w"
+                      src="assets/nfc-recto-640.webp?v=13.0"
+                      srcset="assets/nfc-recto-640.webp?v=13.0 640w, assets/nfc-recto-hd.webp?v=13.0 1268w"
                       sizes="(max-width: 600px) 92vw, 580px"
                       alt="FIACCOF CONNECT — الوجه الأمامي"
                       class="nfc-face__photo"
@@ -571,13 +571,13 @@
                   <div class="nfc-face nfc-face--back">
                     <img
                       id="nfc-stage-verso-img"
-                      src="assets/nfc-verso-640.webp"
-                      srcset="assets/nfc-verso-640.webp 640w, assets/nfc-verso-hd.webp 1268w"
+                      src="assets/nfc-verso-640.webp?v=13.0"
+                      srcset="assets/nfc-verso-640.webp?v=13.0 640w, assets/nfc-verso-hd.webp?v=13.0 1268w"
                       sizes="(max-width: 600px) 92vw, 580px"
                       alt="FIACCOF CONNECT — الوجه الخلفي ورمز QR"
                       class="nfc-face__photo"
-                      width="1024"
-                      height="646"
+                      width="1268"
+                      height="800"
                       loading="lazy"
                       decoding="async"
                       draggable="false"
@@ -681,7 +681,7 @@
         <button type="button" class="modal-face-item modal-face-btn" data-zoom-face="recto">
           <span class="modal-face-tag" data-i18n="nfc_recto_label">الوجه الأمامي</span>
           <div class="modal-card-preview">
-            <img id="nfc-modal-recto-img" src="assets/nfc-recto-640.webp" alt="FIACCOF — الوجه الأمامي" class="modal-card-preview__img" width="640" height="404" loading="lazy" decoding="async">
+            <img id="nfc-modal-recto-img" src="assets/nfc-recto-640.webp?v=13.0" alt="FIACCOF — الوجه الأمامي" class="modal-card-preview__img" width="640" height="404" loading="lazy" decoding="async">
           </div>
           <span class="modal-face-zoom-cue" data-i18n="nfc_tap_zoom">اضغط للتكبير ⤢</span>
         </button>
@@ -689,7 +689,7 @@
         <button type="button" class="modal-face-item modal-face-btn" data-zoom-face="verso">
           <span class="modal-face-tag" data-i18n="nfc_verso_label">الوجه الخلفي</span>
           <div class="modal-card-preview">
-            <img id="nfc-modal-verso-img" src="assets/nfc-verso-640.webp" alt="FIACCOF — الوجه الخلفي ورمز QR" class="modal-card-preview__img" width="640" height="404" loading="lazy" decoding="async">
+            <img id="nfc-modal-verso-img" src="assets/nfc-verso-640.webp?v=13.0" alt="FIACCOF — الوجه الخلفي ورمز QR" class="modal-card-preview__img" width="640" height="404" loading="lazy" decoding="async">
           </div>
           <span class="modal-face-zoom-cue" data-i18n="nfc_tap_zoom">اضغط للتكبير ⤢</span>
         </button>
@@ -737,6 +737,6 @@
   <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=12.0" defer></script>
+  <script src="app.js?v=13.0" defer></script>
 </body>
 </html>

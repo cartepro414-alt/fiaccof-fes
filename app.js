@@ -1408,9 +1408,9 @@
     if (!dom.nfcZoomImg) return;
 
     const map = {
-      recto: { src: 'assets/nfc-recto-hd.webp', title: t('nfc_recto_label'), alt: t('nfc_recto_alt'), w: 1268, h: 800 },
-      verso: { src: 'assets/nfc-verso-hd.webp', title: t('nfc_verso_label'), alt: t('nfc_verso_alt'), w: 1268, h: 800 },
-      qr:    { src: 'assets/nfc-qr-only.png',   title: t('nfc_qr_large'),    alt: t('nfc_qr_alt'),    w: 271,  h: 271 }
+      recto: { src: 'assets/nfc-recto-hd.webp?v=13.0', title: t('nfc_recto_label'), alt: t('nfc_recto_alt'), w: 1268, h: 800 },
+      verso: { src: 'assets/nfc-verso-hd.webp?v=13.0', title: t('nfc_verso_label'), alt: t('nfc_verso_alt'), w: 1268, h: 800 },
+      qr:    { src: 'assets/nfc-qr-only.png?v=13.0',   title: t('nfc_qr_large'),    alt: t('nfc_qr_alt'),    w: 540,  h: 540 }
     };
     const cfg = map[mode];
     dom.nfcZoomImg.src = cfg.src;

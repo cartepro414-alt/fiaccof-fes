@@ -1792,3 +1792,79 @@ html[data-theme="dark"] .opca-verification { color:#f6e7c1; }
 .office-reminder__btn { border:1px solid rgba(206,165,84,.65); border-radius:9px; background:#152941; color:#fff4d3; min-height:44px; padding:8px; font:inherit; font-weight:700; }
 .office-reminder p { font-size:.71rem; color:var(--ink-muted); margin:0; }
 @media(max-width:420px) { .contact-review-tile { width:70%; margin-top:8px; min-height:49px; border-width:8px; } }
+
+/* V14 — Institutional credential: one calm ivory/sapphire surface, numbered register. */
+#opca-monument {
+  position: relative;
+  min-width: 0;
+  margin: 4px 0 6px;
+  padding: 17px 18px;
+  gap: 15px;
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  background: var(--glass-bg);
+  box-shadow: var(--glass-shadow), inset 0 0 0 3px rgba(202,163,88,.08);
+}
+#opca-monument .opca-free__visual { min-width: 0; animation: none; }
+#opca-monument .opca-free__emblem-wrap, #opca-monument .opca-free__img { width: min(174px,100%); }
+#opca-monument .opca-free__shadow { width: 104px; height: 8px; margin-top: 3px; }
+#opca-monument .opca-free__copy { min-width: 0; gap: 5px; }
+#opca-monument .opca-monument__kicker { font-size: .75rem; font-weight: 800; letter-spacing: 0; }
+#opca-monument .opca-monument__title { font-size: clamp(1rem,3.6vw,1.16rem); line-height: 1.5; }
+#opca-monument .opca-monument__org { font-size: .84rem; line-height: 1.6; }
+#opca-monument .opca-monument__law { font-size: .73rem; line-height: 1.7; color: var(--ink-secondary); margin-top: 3px; }
+#opca-monument .opca-registration {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  border: 1px solid #cfa350;
+  border-radius: 13px;
+  padding: 3px 11px 4px;
+  margin-top: 8px;
+  background: linear-gradient(132deg,#253e5a 0%,#142940 48%,#0b182c 100%);
+  box-shadow: 0 5px 12px rgba(8,23,43,.18), inset 0 0 0 2px rgba(245,216,142,.12), inset 0 1px 2px rgba(255,255,255,.20);
+  color: #f7edda;
+  text-decoration: none;
+  text-align: center;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+#opca-monument .opca-registration__identity { display: flex; align-items: center; justify-content: center; gap: 14px; min-height: 45px; }
+#opca-monument .opca-registration__label { font-size: .84rem; font-weight: 800; color: #f7edda; }
+#opca-monument .opca-registration__number {
+  font-family: var(--font-latin);
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: .055em;
+  font-variant-numeric: tabular-nums;
+  color: #f5d88e;
+  text-shadow: 0 1px 0 #fff1c6, 0 3px 5px rgba(0,0,0,.35);
+}
+#opca-monument .opca-registration__action { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 30px; padding: 3px 0; border-top: 1px solid rgba(245,216,142,.27); color: #f7edda; font-size: .73rem; font-weight: 700; }
+#opca-monument .opca-registration:hover, #opca-monument .opca-registration:focus-visible { border-color: #f5d88e; box-shadow: 0 4px 14px rgba(8,23,43,.28), 0 0 0 2px rgba(207,163,80,.2); }
+#save-contact-top .contact-tile__label { max-width: 100%; overflow-wrap: normal; }
+@media(max-width:600px) {
+  #opca-monument { padding: 12px 12px 13px; gap: 5px; border-radius: 19px; }
+  #opca-monument .opca-free__emblem-wrap,#opca-monument .opca-free__img { width: 156px; }
+  #opca-monument .opca-free__copy { width:100%; text-align:center; align-items:center; }
+  #opca-monument .opca-registration { width: min(100%,310px); }
+}
+@media(max-width:360px) {
+  #opca-monument { padding-inline:10px; }
+  #opca-monument .opca-registration__number { font-size: 1.9rem; }
+  #save-contact-top .contact-tile__label { font-size: .61rem; }
+}
+
+/* V14 — Direct, clearly labelled office contacts; no duplicate hero buttons. */
+.office-contacts { min-width:0; padding:12px 11px; display:flex; flex-direction:column; gap:0; }
+.office-contacts__title { margin:0 0 5px; font-size:.93rem; color:var(--gold-ink); font-weight:800; }
+.office-contacts__row { display:grid; grid-template-columns:30px minmax(0,1fr) 13px; gap:8px; align-items:center; padding:8px 0; min-height:48px; border-top:1px solid var(--glass-border); }
+.office-contacts__row:first-of-type { border-top:0; }
+.office-contacts__row img { width:28px; height:28px; object-fit:contain; }
+.office-contacts__body { display:flex; flex-direction:column; min-width:0; gap:1px; }
+.office-contacts__label { font-size:.71rem; color:var(--ink-secondary); font-weight:700; }
+.office-contacts__value { direction:ltr; unicode-bidi:isolate; font-family:var(--font-latin); font-size:clamp(.74rem,3.35vw,.9rem); color:var(--ink-primary); line-height:1.4; font-weight:800; overflow-wrap:anywhere; align-self:flex-start; }
+.office-contacts__cue { color:var(--gold-ink); font-size:.8rem; }
+.office-contacts__row:hover .office-contacts__value { text-decoration:underline; text-underline-offset:3px; }

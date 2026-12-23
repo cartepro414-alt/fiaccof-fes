@@ -66,7 +66,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12.0">
+  <link rel="stylesheet" href="style.css?v=14.0">
 </head>
 <body>
   <!-- Multi-layered Ivory Crystal Atelier Depth Backdrop -->
@@ -173,8 +173,14 @@
             <span class="opca-monument__kicker" data-i18n="opca_kicker">الاعتماد المهني</span>
             <p class="opca-monument__title" data-i18n="owner_title">محاسب معتمد من طرف الدولة</p>
             <p class="opca-monument__org" data-i18n="opca_caption">المنظمة المهنية للمحاسبين المعتمدين</p>
-            <p class="opca-monument__law" data-i18n="opca_law">ممارسة منظمة وفق القانون رقم 127-12 المعدل بالقانون 53-19</p>
-            <a class="opca-verification" href="https://www.opca.ma/tableau?page=18#:~:text=EL%20KORAICHI" target="_blank" rel="noopener noreferrer"><span data-i18n="opca_verify">رقم القيد 441 · تحقق من السجل الرسمي</span> <span aria-hidden="true">↗</span></a>
+            <p class="opca-monument__law" data-i18n="opca_law">ممارسة منظمة وفق القانون رقم ⁦127-12⁩ المعدل بالقانون ⁦53-19⁩</p>
+            <a class="opca-verification opca-registration" href="https://www.opca.ma/tableau?page=18#:~:text=EL%20KORAICHI" target="_blank" rel="noopener noreferrer">
+              <span class="opca-registration__identity">
+                <span class="opca-registration__label" data-i18n="opca_registration_label">رقم القيد</span>
+                <bdi class="opca-registration__number" dir="ltr">441</bdi>
+              </span>
+              <span class="opca-registration__action"><span data-i18n="opca_registration_verify">تحقق من السجل الرسمي</span><span aria-hidden="true">↗</span></span>
+            </a>
           </div>
         </div>
 
@@ -216,12 +222,12 @@
           </a>
 
           <!-- Permanent Gentle GPU Luminance on Save Contact -->
-          <a href="FIACCOF.vcf?v=12.0" download="FIACCOF.vcf" class="contact-tile surface-bouton-contact touch-bloom is-save-permanent" id="save-contact-top" data-action="vcard">
+          <a href="FIACCOF.vcf?v=14.0" download="FIACCOF.vcf" class="contact-tile surface-bouton-contact touch-bloom is-save-permanent" id="save-contact-top" data-action="vcard">
             <span class="save-aura" aria-hidden="true"></span>
             <span class="contact-tile__icon-wrap">
               <img src="assets/icone-vcard.webp" alt="" class="contact-tile__icon" width="38" height="38">
             </span>
-            <span class="contact-tile__label" data-i18n="act_save">حفظ جهة الاتصال</span>
+            <span class="contact-tile__label" data-i18n="act_save">إضافة جهة اتصال</span>
           </a>
         </div>
         <a href="https://search.google.com/local/writereview?placeid=ChIJSz5pnfWLnw0RxM1CTgkY250" target="_blank" rel="noopener noreferrer" class="contact-tile contact-review-tile surface-bouton-contact touch-bloom" data-led-seq="top-google-review">
@@ -510,16 +516,39 @@
             </div>
           </div>
 
-          <a href="tel:+212535733311" class="phone-atelier atelier-glass touch-bloom" data-led-seq="avail-phone">
-            <div class="phone-plaque__icon-wrap">
-              <img src="assets/icone-appel.webp" alt="" class="phone-plaque__icon" width="38" height="38" loading="lazy" decoding="async">
-            </div>
-            <div class="phone-plaque__body">
-              <span class="phone-plaque__label" data-i18n="info_phone_label">الهاتف الثابت للمكتب</span>
-              <strong class="phone-plaque__value" dir="ltr">+212 5 35 73 33 11</strong>
-              <span class="phone-plaque__cta" data-i18n="info_phone_tap">اضغط للاتصال الفوري · فاس</span>
-            </div>
-          </a>
+          <div class="atelier-glass office-contacts" id="office-contact-details">
+            <h3 class="office-contacts__title" data-i18n="office_contacts_title">بيانات الاتصال</h3>
+            <a class="office-contacts__row" href="tel:+212535733311">
+              <img src="assets/icone-appel.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_phone_label">الهاتف الثابت للمكتب</span><bdi dir="ltr" class="office-contacts__value">+212 5 35 73 33 11</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+            <a class="office-contacts__row" href="tel:+212614147575">
+              <img src="assets/icone-appel.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_mobile_office">الهاتف المحمول للمكتب</span><bdi dir="ltr" class="office-contacts__value">+212 6 14 14 75 75</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+            <a class="office-contacts__row" href="tel:+212661412204">
+              <img src="assets/icone-appel.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_mobile_personal">الهاتف الشخصي</span><bdi dir="ltr" class="office-contacts__value">+212 6 61 41 22 04</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+            <a class="office-contacts__row" href="mailto:fiaccof@gmail.com">
+              <img src="assets/icone-email.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_email_office">البريد الرسمي للمكتب</span><bdi dir="ltr" class="office-contacts__value">fiaccof@gmail.com</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+            <a class="office-contacts__row" href="mailto:edifiaccof@gmail.com">
+              <img src="assets/icone-email.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_email_other">بريد المكتب الإضافي</span><bdi dir="ltr" class="office-contacts__value">edifiaccof@gmail.com</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+            <a class="office-contacts__row" href="mailto:fiaccoffes@gmail.com">
+              <img src="assets/icone-email.webp" width="30" height="30" alt="" loading="lazy" decoding="async">
+              <span class="office-contacts__body"><span class="office-contacts__label" data-i18n="info_email_personal">البريد الشخصي</span><bdi dir="ltr" class="office-contacts__value">fiaccoffes@gmail.com</bdi></span>
+              <span aria-hidden="true" class="office-contacts__cue">↗</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -664,9 +693,9 @@
       <img src="assets/icone-itineraire.webp" alt="" class="dock-btn__icon" width="24" height="24">
       <span class="dock-btn__label" data-i18n="dock_directions">الموقع</span>
     </a>
-    <a href="FIACCOF.vcf?v=12.0" download="FIACCOF.vcf" class="dock-btn is-save-permanent-dock" id="save-contact-dock" data-action="vcard">
+    <a href="FIACCOF.vcf?v=14.0" download="FIACCOF.vcf" class="dock-btn is-save-permanent-dock" id="save-contact-dock" data-action="vcard" aria-label="إضافة جهة اتصال">
       <img src="assets/icone-vcard.webp" alt="" class="dock-btn__icon" width="24" height="24">
-      <span class="dock-btn__label" data-i18n="dock_save">حفظ</span>
+      <span class="dock-btn__label" data-i18n="dock_save">إضافة</span>
     </a>
   </nav>
 
@@ -737,6 +766,6 @@
   <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=13.0" defer></script>
+  <script src="app.js?v=14.0" defer></script>
 </body>
 </html>

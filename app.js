@@ -36,10 +36,12 @@
       owner_title: 'محاسب معتمد من طرف الدولة',
       opca_kicker: 'الاعتماد المهني',
       opca_caption: 'المنظمة المهنية للمحاسبين المعتمدين',
-      opca_law: 'ممارسة منظمة وفق القانون رقم 127-12 المعدل بالقانون 53-19',
+      opca_law: 'ممارسة منظمة وفق القانون رقم ⁦127-12⁩ المعدل بالقانون ⁦53-19⁩',
       descriptor: 'مكتب المحاسبة والاستشارة الجبائية وتأسيس الشركات',
       portrait_alt: 'صورة السيد القريشي ميلود — عرض الصورة كاملة',
       opca_verify: 'رقم القيد 441 · تحقق من السجل الرسمي',
+      opca_registration_label: 'رقم القيد',
+      opca_registration_verify: 'تحقق من السجل الرسمي',
       act_review: 'تقييم على Google',
       reminder_title: 'ذكّرني بالاتصال بالمكتب',
       reminder_label: 'اليوم والساعة (بتوقيت جهازك)',
@@ -53,13 +55,13 @@
       act_whatsapp: 'واتساب',
       act_email: 'بريد إلكتروني',
       act_directions: 'الموقع',
-      act_save: 'حفظ جهة الاتصال',
+      act_save: 'إضافة جهة اتصال',
 
       dock_call: 'اتصال',
       dock_whatsapp: 'واتساب',
       dock_email: 'بريد',
       dock_directions: 'الموقع',
-      dock_save: 'حفظ',
+      dock_save: 'إضافة',
 
       consult_title: 'طلب موعد أو استشارة',
       consult_lead: 'اختر حاجتك في خطوة واحدة ليظهر لك خيار التواصل المباشر برسالة جاهزة.',
@@ -126,6 +128,12 @@
       hours_closed: 'مغلق',
       hours_tz_note: 'حسب التوقيت الرسمي للمغرب (فاس) — باستثناء العطل الرسمية.',
       info_phone_label: 'الهاتف الثابت للمكتب',
+      office_contacts_title: 'بيانات الاتصال',
+      info_mobile_office: 'الهاتف المحمول للمكتب',
+      info_mobile_personal: 'الهاتف الشخصي',
+      info_email_office: 'البريد الرسمي للمكتب',
+      info_email_personal: 'البريد الشخصي',
+      info_email_other: 'بريد المكتب الإضافي',
       info_phone_tap: 'اضغط للاتصال الفوري · فاس',
 
       nfc_kicker: 'بطاقة الأعمال الرقمية',
@@ -206,6 +214,8 @@
       descriptor: 'Cabinet de comptabilité, conseil fiscal et constitution de sociétés',
       portrait_alt: 'Portrait de MR EL KORAICHI MILOUD — afficher la photo entière',
       opca_verify: 'N° d’inscription 441 · Vérifier au registre officiel',
+      opca_registration_label: 'N° d’inscription',
+      opca_registration_verify: 'Vérifier au registre officiel',
       act_review: 'Avis Google',
       reminder_title: 'Me rappeler d’appeler le cabinet',
       reminder_label: 'Jour et heure (heure de votre appareil)',
@@ -219,13 +229,13 @@
       act_whatsapp: 'WhatsApp',
       act_email: 'E-mail',
       act_directions: 'Itinéraire',
-      act_save: 'Enregistrer',
+      act_save: 'Ajouter un contact',
 
       dock_call: 'Appeler',
       dock_whatsapp: 'WhatsApp',
       dock_email: 'E-mail',
       dock_directions: 'Itinéraire',
-      dock_save: 'Enregistrer',
+      dock_save: 'Ajouter',
 
       consult_title: 'Demander un rendez-vous ou un conseil',
       consult_lead: 'Sélectionnez votre besoin en un geste pour afficher le contact direct avec un message prêt à envoyer.',
@@ -292,6 +302,12 @@
       hours_closed: 'Fermé',
       hours_tz_note: 'Heure légale du Maroc (Fès) — hors jours fériés.',
       info_phone_label: 'Téléphone fixe du cabinet',
+      office_contacts_title: 'Coordonnées',
+      info_mobile_office: 'Mobile du cabinet',
+      info_mobile_personal: 'Mobile personnel',
+      info_email_office: 'E-mail officiel du cabinet',
+      info_email_personal: 'E-mail personnel',
+      info_email_other: 'Autre e-mail du cabinet',
       info_phone_tap: 'Appuyez pour appeler · Fès',
 
       nfc_kicker: 'Carte de visite numérique',
@@ -372,6 +388,8 @@
       descriptor: 'Accounting, Tax Advisory & Company Formation Firm',
       portrait_alt: 'Portrait of MR EL KORAICHI MILOUD — view full photograph',
       opca_verify: 'Registration no. 441 · Verify official register',
+      opca_registration_label: 'Registration No.',
+      opca_registration_verify: 'Verify official register',
       act_review: 'Google Review',
       reminder_title: 'Remind me to call the office',
       reminder_label: 'Date and time (your device’s time)',
@@ -385,13 +403,13 @@
       act_whatsapp: 'WhatsApp',
       act_email: 'Email',
       act_directions: 'Directions',
-      act_save: 'Save Contact',
+      act_save: 'Add contact',
 
       dock_call: 'Call',
       dock_whatsapp: 'WhatsApp',
       dock_email: 'Email',
       dock_directions: 'Directions',
-      dock_save: 'Save',
+      dock_save: 'Add',
 
       consult_title: 'Request an Appointment or Consultation',
       consult_lead: 'Select your need in one tap to reveal direct contact options with a ready-to-send message.',
@@ -458,6 +476,12 @@
       hours_closed: 'Closed',
       hours_tz_note: 'Morocco official time (Fes) — excluding public holidays.',
       info_phone_label: 'Office Landline',
+      office_contacts_title: 'Contact details',
+      info_mobile_office: 'Office mobile',
+      info_mobile_personal: 'Personal mobile',
+      info_email_office: 'Official office email',
+      info_email_personal: 'Personal email',
+      info_email_other: 'Other office email',
       info_phone_tap: 'Tap to call directly · Fes',
 
       nfc_kicker: 'Digital Business Card',
@@ -954,6 +978,7 @@
     // Localize ALL accessible labels, titles, alts, and placeholders
     if (dom.portraitAlt) dom.portraitAlt.setAttribute('aria-label', t('portrait_alt'));
     if (dom.opcaImg) dom.opcaImg.setAttribute('alt', t('opca_caption'));
+    dom.vcardLinks.forEach(link => link.setAttribute('aria-label', t('act_save')));
     if (dom.nameInput) dom.nameInput.placeholder = t('opt_name_ph');
     if (dom.dateInput) dom.dateInput.placeholder = t('opt_date_ph');
     if (dom.langNav) dom.langNav.setAttribute('aria-label', t('aria_lang_nav'));
